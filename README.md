@@ -120,8 +120,8 @@ Calculating "days remaining" reliably. Subtracting dates directly can be off by 
 | Languages | HTML5, CSS3, vanilla JavaScript | The whole app |
 | Browser APIs | `localStorage`, SVG | Saving data and drawing the chart |
 | Libraries / frameworks | **None** | No third-party libraries, no external fonts or CDNs |
-| Hosting | `ADD YOURS: e.g. GitHub Pages / Netlify` | Live link |
-| Other tools | `ADD YOURS: e.g. VS Code, screen recorder, editor for video` | |
+| Hosting | `(https://github.com/cloudycandy/Moneywise-tracker)` | Live link |
+| Other tools | `Adobe Editor` | |
 
 ---
 
