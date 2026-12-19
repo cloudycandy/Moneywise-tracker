@@ -5,7 +5,7 @@
 MoneyWise is a simple, colourful, browser-based money tracker for students. It helps you record pocket money and expenses, see where your money goes, and make steady progress towards a savings goal with a target date.
 
 - **Live app:** `(https://cloudycandy.github.io/Moneywise-tracker/)`
-- **Explanation video:** `PASTE YOUR UNLISTED YOUTUBE / DRIVE LINK HERE`
+- **Explanation video:** `(https://youtu.be/adt7hP5pYPA)`
 - **Built by:** `DAANYA T R `
 
 > All data in the app is sample or fictional. No real personal details are collected, and nothing ever leaves your browser.
